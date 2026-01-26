@@ -1,0 +1,30 @@
+<html>
+<head>
+<script language="JavaScript">
+function colorChange(x)
+{ 
+	document.f.t2.value=x
+	document.bgColor=x
+	alert(x)
+}  
+function changeColor1()
+{
+	document.bgColor="cyan"
+}
+function changeColor2()
+{
+	document.bgColor="pink"
+}
+</script>
+</head>
+<body>
+<p>This is a new repo</p>
+<form name="f">
+<input type="text" value="" name="t1">
+<input type="text" value="" name="t2">
+
+<input type="button" value="changeText" onClick="colorChange(document.f.t1.value)">
+<input type="button" value="changeBackground" onMouseOver="changeColor1()" onMouseOut="changeColor2()">
+</form>
+</body>
+</html>
